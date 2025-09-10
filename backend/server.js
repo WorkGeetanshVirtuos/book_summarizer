@@ -13,7 +13,7 @@ app.use(express.json());
 const upload = multer({ storage: multer.memoryStorage() });
 
 app.use(cors({
-    origin: 'http://localhost:5173'
+    origin: 'your-frontend-url'
 }));
 
 
