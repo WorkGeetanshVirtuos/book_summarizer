@@ -131,7 +131,7 @@ def summarize_text(ARTICLE: str, max_length: int = 130, min_length: int = 0) -> 
         except Exception:
             logger.debug("Could not move input tensors to model device; continuing on default device.")
 
-    # call generate
+    # Call generate
     try:
         summary_ids = model.generate(**inputs_for_generate, **gen_kwargs)
     except Exception as e:
